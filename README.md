@@ -66,6 +66,7 @@ USING to_date(sales_date, 'MM-DD-YYYY');
 Ensured accurate time-based calculations and extraction.
 
 **2️.Time-Series Profit Modeling**
+
 Quarter Classification
 
 Extracted month values using:
